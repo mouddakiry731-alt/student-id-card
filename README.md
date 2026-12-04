@@ -114,3 +114,5 @@ Chaque étudiant prépare son propre speech. Tous les membres doivent comprendre
 - `assets/student-photo.png` : portrait illustratif.
 ## Contribution
 This project was improved by a second collaborator.
+## My Contribution
+Updated by Mouddakir Yassine.
