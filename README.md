@@ -112,3 +112,5 @@ Chaque étudiant prépare son propre speech. Tous les membres doivent comprendre
 - `style.css` : mise en forme responsive.
 - `script.js` : interactions, validation DOM et aperçu de la photo importée.
 - `assets/student-photo.png` : portrait illustratif.
+## Contribution
+This project was improved by a second collaborator.
