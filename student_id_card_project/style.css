@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap');
+:root{--navy:#102a43;--blue:#1769aa;--cyan:#dff4f7;--ink:#183044;--muted:#688096;--paper:#f3f7fb}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 10% 10%,#e2f1f7,transparent 34%),var(--paper);font-family:'DM Sans',sans-serif;color:var(--ink);min-height:100vh}
+.page{max-width:1120px;margin:auto;padding:44px 24px}
+.page-header{text-align:center;margin-bottom:34px}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--blue);margin:0 0 9px}
+h1,h2,p{margin-top:0}
+h1{font:800 clamp(28px,4vw,42px) 'Manrope',sans-serif;color:var(--navy);margin-bottom:8px}
+.subtitle{color:var(--muted);margin:0}
+.workspace{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.student-card{position:relative;overflow:hidden;background:linear-gradient(135deg,#fff 0%,#f2faff 100%);border:1px solid #d6e5ef;border-radius:24px;padding:25px;box-shadow:0 22px 55px #173b5818;min-height:345px}
+.student-card:before{content:"";position:absolute;width:250px;height:250px;border-radius:50%;background:#dff3f8;right:-110px;bottom:-135px}
+.card-top{display:flex;align-items:center;gap:12px;border-bottom:1px solid #dce8ef;padding-bottom:16px}
+.university-mark{width:48px;height:48px;border-radius:14px;background:var(--navy);color:white;display:grid;place-items:center;position:relative;flex:none}
+.mark-symbol{font:800 25px 'Manrope';line-height:1}.mark-name{font-size:8px;letter-spacing:1px}
+.institution{display:flex;flex-direction:column;gap:4px;min-width:0}
+.institution strong{font-size:11px;letter-spacing:.55px;color:var(--navy)}
+.institution span{font-size:9px;color:var(--muted);letter-spacing:.7px}
+.year-badge{margin-left:auto;background:#e6f2f8;color:var(--blue);font-size:10px;font-weight:800;padding:7px 9px;border-radius:8px;white-space:nowrap}
+.card-label{font:800 13px 'Manrope';letter-spacing:2px;color:var(--blue);margin:22px 0 15px}
+.student-info{display:flex;gap:20px;align-items:center;position:relative;z-index:1}
+.student-photo{width:124px;height:148px;object-fit:cover;border-radius:13px;border:4px solid white;box-shadow:0 5px 16px #102a4320;background:#e8eef3}
+.details{min-width:0}.field-label{font-size:9px;letter-spacing:1.1px;color:#8094a5;font-weight:800;margin:8px 0 3px}
+.details h2{font:800 20px 'Manrope';color:var(--navy);margin:0 0 8px;overflow-wrap:anywhere}
+.value{font-size:13px;font-weight:600;color:#29465d;margin:0}
+.card-footer{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dce8ef;margin-top:20px;padding-top:13px;color:var(--muted);font-size:10px}
+.validity{color:#16845b;font-weight:800;letter-spacing:1px}
+.panel{background:#fff;border:1px solid #e0eaf1;border-radius:20px;padding:24px;box-shadow:0 12px 35px #173b580d}
+.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.panel-heading h2{font:800 20px 'Manrope';color:var(--navy);margin:0}
+.edit-icon{background:#eaf5fa;color:var(--blue);border-radius:12px;padding:10px 13px}
+form{display:grid;gap:8px}label{font-size:12px;font-weight:700;color:#35536a;margin-top:5px}
+input,select{width:100%;border:1px solid #d8e4ec;border-radius:10px;padding:11px 12px;font:14px 'DM Sans';color:var(--ink);background:#fbfdff;outline:none}
+input:focus,select:focus{border-color:#398bc1;box-shadow:0 0 0 3px #398bc11a}
+button{font:700 12px 'DM Sans';border:0;border-radius:10px;padding:12px 15px;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-1px);filter:brightness(.97)}
+.primary-btn{background:var(--navy);color:white;margin-top:9px}
+.secondary-btn{background:#eaf3f8;color:var(--navy)}
+.message{font-size:12px;min-height:16px;margin:2px 0 0;color:#16845b}
+.tools{margin-top:24px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+#count{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:5px;border-radius:50%;background:white}
+.live-preview{border-top:1px solid #e7eef3;padding-top:17px}
+.live-preview label{display:block;margin-bottom:8px}
+#liveOutput{font-size:13px;color:var(--blue);font-weight:600;margin:10px 0 0;min-height:18px}
+.page-footer{display:flex;justify-content:space-between;gap:12px;margin-top:25px;color:#8093a3;font-size:11px}
+.student-card.alternate{background:linear-gradient(135deg,#102a43,#1769aa);border-color:#102a43}
+.student-card.alternate .institution strong,.student-card.alternate .card-label,.student-card.alternate .details h2,.student-card.alternate .value{color:white}
+.student-card.alternate .institution span,.student-card.alternate .field-label,.student-card.alternate .card-footer{color:#d4e5f1}
+.student-card.alternate .card-top,.student-card.alternate .card-footer{border-color:#ffffff35}
+.student-card.alternate .year-badge{background:#ffffff20;color:white}
+@media(max-width:820px){.workspace{grid-template-columns:1fr}.student-card{max-width:620px;width:100%;margin:auto}}
+@media(max-width:520px){.page{padding:28px 14px}.student-card{padding:18px}.student-info{gap:13px}.student-photo{width:100px;height:125px}.details h2{font-size:17px}.institution strong{font-size:9px}.institution span{font-size:8px}.year-badge{font-size:8px;padding:6px}.page-footer{flex-direction:column}}
+
+.upload-help{font-size:11px;color:#8094a5;margin:0 0 4px}

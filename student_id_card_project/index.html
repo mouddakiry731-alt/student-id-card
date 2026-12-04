@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini-projet de carte étudiant - HTML, CSS et JavaScript DOM">
+  <title>Student ID Card | Université Chouaib Doukkali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <p class="eyebrow">MINI-PROJET • HTML / CSS / JAVASCRIPT</p>
+      <h1 id="pageTitle">Carte d'étudiant numérique</h1>
+      <p class="subtitle">Université Chouaib Doukkali — Faculté des Sciences, El Jadida</p>
+    </header>
+
+    <section class="workspace" aria-label="Carte étudiant et formulaire">
+      <article class="student-card" id="studentCard">
+        <div class="card-top">
+          <div class="university-mark" aria-label="Logo stylisé de l'université">
+            <span class="mark-symbol">U</span>
+            <span class="mark-name">UCD</span>
+          </div>
+          <div class="institution">
+            <strong>UNIVERSITÉ CHOUIB DOUKKALI</strong>
+            <span>FACULTÉ DES SCIENCES • EL JADIDA</span>
+          </div>
+          <span class="year-badge">2026–2027</span>
+        </div>
+
+        <div class="card-label">CARTE D'ÉTUDIANT</div>
+        <div class="student-info">
+          <img id="studentPhoto" class="student-photo" src="assets/student-photo.png"
+               alt="Photo illustrative d'un étudiant">
+          <div class="details">
+            <p class="field-label">NOM ET PRÉNOM</p>
+            <h2 id="displayName">Yassine Amrani</h2>
+            <p class="field-label">CODE MASSAR / MATRICULE</p>
+            <p class="value" id="displayId">D140012345</p>
+            <p class="field-label">FILIÈRE</p>
+            <p class="value" id="displayProgram">Intelligence Artificielle</p>
+            <p class="field-label">NIVEAU</p>
+            <p class="value" id="displayLevel">Semestre 5 — S5</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span>Année universitaire 2026–2027</span>
+          <span class="validity">ÉTUDIANT</span>
+        </div>
+      </article>
+
+      <section class="editor panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">PERSONNALISATION</p>
+            <h2>Modifier la carte</h2>
+          </div>
+          <span class="edit-icon">✎</span>
+        </div>
+        <form id="studentForm" novalidate>
+          <label for="fullName">Nom et prénom</label>
+          <input id="fullName" name="fullName" type="text" value="Yassine Amrani"
+                 placeholder="Ex. Sara El Fassi" required minlength="3">
+
+          <label for="studentId">Matricule</label>
+          <input id="studentId" name="studentId" type="text" value="D140012345"
+                 placeholder="Votre matricule" required>
+
+          <label for="program">Filière</label>
+          <input id="program" name="program" type="text" value="Intelligence Artificielle"
+                 placeholder="Votre filière" required>
+
+          <label for="photoUpload">Photo de l'étudiant</label>
+          <input id="photoUpload" name="photoUpload" type="file" accept="image/*">
+          <p class="upload-help">Formats image : JPG, PNG, WEBP. La photo s'affiche immédiatement.</p>
+
+          <label for="level">Niveau</label>
+          <select id="level" name="level">
+            <option>Semestre 1 — S1</option><option>Semestre 2 — S2</option>
+            <option>Semestre 3 — S3</option><option>Semestre 4 — S4</option>
+            <option selected>Semestre 5 — S5</option><option>Semestre 6 — S6</option>
+          </select>
+          <button class="primary-btn" type="submit">Mettre à jour la carte</button>
+          <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+
+    <section class="tools panel">
+      <div class="panel-heading">
+        <div><p class="eyebrow">DÉMONSTRATION DOM</p><h2>Interactions JavaScript</h2></div>
+      </div>
+      <div class="actions">
+        <button id="titleButton" class="secondary-btn" type="button">Changer le titre</button>
+        <button id="styleButton" class="secondary-btn" type="button">Changer le style</button>
+        <button id="countButton" class="secondary-btn" type="button">Compter les clics <span id="count">0</span></button>
+      </div>
+      <div class="live-preview">
+        <label for="liveText">Texte dynamique (événement input)</label>
+        <input id="liveText" type="text" placeholder="Écrivez un message...">
+        <p id="liveOutput">Votre texte apparaîtra ici.</p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Projet pédagogique — DOM & événements JavaScript</span>
+      <span>Faculté des Sciences, El Jadida</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
